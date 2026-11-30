@@ -11,8 +11,8 @@ cryptography>=50.0.2   # <50 has GHSA-g6cj-pr64-35w5 (Bleichenbacher oracle, HIG
 keyring>=25.7.0
 python-multipart>=0.0.34
 websockets>=17.4
-httpx>=0.28.1
-yt-dlp>=2026.10.26,<2027.1.0
+httpx>=0.29.0
+yt-dlp>=2026.11.23,<2027.1.0
 Pillow>=12.3.0         # <12.3 has GHSA-45hq-cxwh-f6vc (decompression-bomb bypass, HIGH)
 
 # Transitive (twitchio, yt-dlp) - floor pinned here for security only:
